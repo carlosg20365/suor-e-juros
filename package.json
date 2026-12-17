@@ -1,0 +1,22 @@
+{
+  "name": "suor-e-juros",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portal estático de finanças pessoais e INSS do canal Suor e Juros, exportado para o GitHub Pages.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/strip-noindex.mjs",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^15.5.7",
+    "react": "^19.1.2",
+    "react-dom": "^19.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "typescript": "^5.8.3"
+  }
+}

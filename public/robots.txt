@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://carlosg20365.github.io/suor-e-juros/sitemap.xml
