@@ -80,7 +80,7 @@ export const escala5x2: Article = {
     },
     {
       type: "p",
-      text: "A emenda altera a jornada de quem trabalha com carteira no regime que ela alcança. Ela não corta aposentadoria, não atrasa o depósito e não muda o final do benefício. O dia do pagamento continua sendo o do [calendário do INSS](/artigos/calendario-inss-2027-pagamento-janeiro-fevereiro/). O valor do piso continua ligado ao salário mínimo, não à escala da fábrica. Essa conta está no [guia do mínimo de 2027](/artigos/salario-minimo-2027-carne-13-salario/).",
+      text: "A emenda altera a jornada de quem trabalha com carteira no regime que ela alcança. Ela não corta aposentadoria, não atrasa o depósito e não muda o final do benefício. O dia do pagamento continua sendo o do [calendário do INSS](/artigos/calendario-inss-2027-pagamento-janeiro-fevereiro/). O valor do piso continua ligado ao salário mínimo, não à escala da fábrica. Essa conta está no [guia do mínimo de 2027](/artigos/salario-minimo-2027-carne-13-salario/). Pensão por morte, quando o cônjuge falece, é outra conta: a do [cálculo da pensão por morte](/artigos/calculo-pensao-por-morte-inss-2026/).",
     },
     {
       type: "p",

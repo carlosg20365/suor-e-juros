@@ -4,6 +4,7 @@ import { chequeRotativo } from "./articles/cheque-rotativo";
 import { descontos60 } from "./articles/descontos-60";
 import { escala5x2 } from "./articles/escala-5x2";
 import { pagamentoMinimo } from "./articles/pagamento-minimo";
+import { pensaoPorMorte } from "./articles/pensao-por-morte";
 import { salarioMinimo } from "./articles/salario-minimo";
 import { tetoJuros } from "./articles/teto-juros";
 
@@ -31,11 +32,12 @@ export const categories: Category[] = [
   {
     id: "aposentadoria",
     label: "Aposentadoria",
-    description: "Benefício, trabalho depois de aposentar e a jornada 5x2.",
+    description: "Benefício, pensão por morte, trabalho depois de aposentar e a jornada 5x2.",
   },
 ];
 
 export const articles: Article[] = [
+  pensaoPorMorte,
   pagamentoMinimo,
   tetoJuros,
   chequeRotativo,
