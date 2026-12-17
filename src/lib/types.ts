@@ -51,4 +51,5 @@ export type Article = {
 export type Short = {
   videoId: string;
   title: string;
+  articleSlug?: string;
 };

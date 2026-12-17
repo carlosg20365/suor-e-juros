@@ -287,11 +287,27 @@ p, li { overflow-wrap: break-word; }
 
 .short-card {
   display: grid;
+  gap: 0.45rem;
+  align-content: start;
+  scroll-snap-align: start;
+}
+
+.short-video {
+  display: grid;
   gap: 0.7rem;
   color: inherit;
   text-decoration: none;
-  scroll-snap-align: start;
 }
+
+.short-guide {
+  width: fit-content;
+  color: #f3e6c4;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-underline-offset: 0.18em;
+}
+
+.short-guide:hover { color: #fff; }
 
 .short-thumb {
   position: relative;
