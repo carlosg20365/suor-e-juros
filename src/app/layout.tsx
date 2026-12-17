@@ -66,6 +66,9 @@ export const metadata: Metadata = {
     description: site.description,
   },
   formatDetection: { telephone: false },
+  verification: {
+    google: "1mQF2ied3DgCg94YcFZXeEytQpUucjFu7Q06Ddr-pzw",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
