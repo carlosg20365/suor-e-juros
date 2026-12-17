@@ -131,7 +131,7 @@ export const descontos60: Article = {
     },
     {
       type: "p",
-      text: "A partir dos 65 anos, aposentadoria e pensão têm uma parcela adicional de isenção no Imposto de Renda. O valor dessa parcela é atualizado pela Receita. Não copie número de declaração antiga. E não some, nessa parcela, o salário de quem voltou a trabalhar: a isenção extra é dos proventos, não do contracheque do emprego.",
+      text: "A partir dos 65 anos, aposentadoria e pensão têm uma parcela adicional de isenção no Imposto de Renda. O valor dessa parcela é atualizado pela Receita. Não copie número de declaração antiga. E não some, nessa parcela, o salário de quem voltou a trabalhar: a isenção extra é dos proventos, não do contracheque do emprego. O valor da pensão em si, para quem perdeu o cônjuge, está no [cálculo da pensão por morte](/artigos/calculo-pensao-por-morte-inss-2026/).",
     },
     {
       type: "p",

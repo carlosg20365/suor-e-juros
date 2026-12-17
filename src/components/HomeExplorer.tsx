@@ -67,10 +67,10 @@ export function HomeExplorer({
     <section className="explorer" id="guias" aria-labelledby="guias-title">
       <div className="section-head">
         <p className="eyebrow">Guias longos</p>
-        <h2 id="guias-title">Sete contas para fazer com calma</h2>
+        <h2 id="guias-title">Oito contas para fazer com calma</h2>
         <p>
-          Dívida de cartão, salário mínimo, calendário do INSS, direitos de quem tem 60 anos ou mais e a escala 5x2.
-          A busca e o filtro acontecem aqui no seu celular — a página já veio pronta.
+          Dívida de cartão, salário mínimo, calendário do INSS, pensão por morte, direitos de quem tem 60 anos ou
+          mais e a escala 5x2. A busca e o filtro acontecem aqui no seu celular — a página já veio pronta.
         </p>
       </div>
 
@@ -80,7 +80,7 @@ export function HomeExplorer({
           <input
             type="search"
             value={query}
-            placeholder="Cartão, INSS, salário, 13º"
+            placeholder="Cartão, INSS, pensão, salário"
             onChange={(event) => setQuery(event.target.value)}
             autoComplete="off"
           />
