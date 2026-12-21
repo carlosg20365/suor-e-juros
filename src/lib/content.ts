@@ -1,10 +1,14 @@
 import type { Article, Block, Category, CategoryId, FaqItem } from "./types";
 import { calendarioInss } from "./articles/calendario-inss";
 import { chequeRotativo } from "./articles/cheque-rotativo";
+import { contasJaneiro } from "./articles/contas-janeiro";
 import { descontos60 } from "./articles/descontos-60";
 import { escala5x2 } from "./articles/escala-5x2";
+import { megaDaVirada } from "./articles/mega-da-virada";
+import { pagamentoDezembro } from "./articles/pagamento-dezembro";
 import { pagamentoMinimo } from "./articles/pagamento-minimo";
 import { pensaoPorMorte } from "./articles/pensao-por-morte";
+import { prazoInss } from "./articles/prazo-inss";
 import { salarioMinimo } from "./articles/salario-minimo";
 import { tetoJuros } from "./articles/teto-juros";
 
@@ -37,6 +41,10 @@ export const categories: Category[] = [
 ];
 
 export const articles: Article[] = [
+  megaDaVirada,
+  prazoInss,
+  contasJaneiro,
+  pagamentoDezembro,
   pensaoPorMorte,
   pagamentoMinimo,
   tetoJuros,

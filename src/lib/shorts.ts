@@ -2,6 +2,26 @@ import type { Short } from "./types";
 
 export const shorts: Short[] = [
   {
+    videoId: "GYESmi71n8M",
+    title: "R$ 1 bilhão da Mega da Virada rende QUANTO por mês?",
+    articleSlug: "mega-da-virada-1-bilhao-quanto-rende",
+  },
+  {
+    videoId: "bC5BMwmFVK4",
+    title: "Cuidado com o bloqueio do BPC: o que você precisa saber",
+    articleSlug: "prazo-inss-31-dezembro-2026-biometria-bpc",
+  },
+  {
+    videoId: "OlspFR5sMu4",
+    title: "Janeiro no vermelho? Faça essa conta e o próximo janeiro já vem pago",
+    articleSlug: "contas-janeiro-ipva-iptu-material-escolar",
+  },
+  {
+    videoId: "NklRuVYQtoA",
+    title: "Aposentado: só 2 finais do INSS recebem antes do Natal (veja o seu)",
+    articleSlug: "pagamento-inss-dezembro-2026-antes-do-natal",
+  },
+  {
     videoId: "SPJaXV-FsuE",
     title: "O marido recebia R$ 3.000. Quanto fica para a viúva?",
     articleSlug: "calculo-pensao-por-morte-inss-2026",
