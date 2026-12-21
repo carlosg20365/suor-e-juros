@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site } from "@/lib/site";
+import { formatLongDate, site } from "@/lib/site";
 
 export function Header() {
   return (
@@ -7,7 +7,7 @@ export function Header() {
       <div className="masthead">
         <p className="dateline">
           <span>Finanças pessoais e INSS</span>
-          <span>17 de dezembro de 2026</span>
+          <span>{formatLongDate(site.updated)}</span>
         </p>
         <div className="brand-row">
           <Link href="/" className="brand">
