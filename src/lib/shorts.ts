@@ -2,6 +2,10 @@ import type { Short } from "./types";
 
 export const shorts: Short[] = [
   {
+    videoId: "sHXg1TTttDY",
+    title: "Dinheiro sumindo do seu INSS? Confira agora!",
+  },
+  {
     videoId: "GYESmi71n8M",
     title: "R$ 1 bilhão da Mega da Virada rende QUANTO por mês?",
     articleSlug: "mega-da-virada-1-bilhao-quanto-rende",

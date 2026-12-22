@@ -4,6 +4,7 @@ import { chequeRotativo } from "./articles/cheque-rotativo";
 import { contasJaneiro } from "./articles/contas-janeiro";
 import { descontos60 } from "./articles/descontos-60";
 import { escala5x2 } from "./articles/escala-5x2";
+import { isencaoIr } from "./articles/isencao-ir";
 import { megaDaVirada } from "./articles/mega-da-virada";
 import { pagamentoDezembro } from "./articles/pagamento-dezembro";
 import { pagamentoMinimo } from "./articles/pagamento-minimo";
@@ -41,6 +42,7 @@ export const categories: Category[] = [
 ];
 
 export const articles: Article[] = [
+  isencaoIr,
   megaDaVirada,
   prazoInss,
   contasJaneiro,
