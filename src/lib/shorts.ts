@@ -2,6 +2,11 @@ import type { Short } from "./types";
 
 export const shorts: Short[] = [
   {
+    videoId: "WCyFUEO_9C8",
+    title: "Seu INSS caiu SEM aumento? Não é erro #inss #aposentado #shorts",
+    articleSlug: "salario-minimo-2027-conta-inss-bpc-mei",
+  },
+  {
     videoId: "cmgMTD-LlgU",
     title: "Salário mínimo de R$ 1.743: A verdade sobre o seu pagamento",
     articleSlug: "salario-minimo-2027-carne-13-salario",

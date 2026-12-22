@@ -11,6 +11,7 @@ import { pagamentoMinimo } from "./articles/pagamento-minimo";
 import { pensaoPorMorte } from "./articles/pensao-por-morte";
 import { prazoInss } from "./articles/prazo-inss";
 import { salarioMinimo } from "./articles/salario-minimo";
+import { salarioMinimoConta } from "./articles/salario-minimo-conta";
 import { tetoJuros } from "./articles/teto-juros";
 
 export const categories: Category[] = [
@@ -42,6 +43,7 @@ export const categories: Category[] = [
 ];
 
 export const articles: Article[] = [
+  salarioMinimoConta,
   isencaoIr,
   megaDaVirada,
   prazoInss,
