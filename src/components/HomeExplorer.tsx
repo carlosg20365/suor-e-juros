@@ -67,11 +67,12 @@ export function HomeExplorer({
     <section className="explorer" id="guias" aria-labelledby="guias-title">
       <div className="section-head">
         <p className="eyebrow">Guias longos</p>
-        <h2 id="guias-title">Treze contas para fazer com calma</h2>
+        <h2 id="guias-title">Catorze contas para fazer com calma</h2>
         <p>
-          Isenção do IR até R$ 5 mil, Mega da Virada, prazo do INSS, contas de janeiro, pagamento de dezembro,
-          dívida de cartão, salário mínimo, calendário do INSS, pensão por morte, direitos de quem tem 60 anos ou
-          mais e a escala 5x2. A busca e o filtro acontecem aqui no seu celular — a página já veio pronta.
+          Salário mínimo 2027 na conta do INSS, do BPC e do MEI, isenção do IR até R$ 5 mil, Mega da Virada, prazo
+          do INSS, contas de janeiro, pagamento de dezembro, dívida de cartão, salário mínimo, calendário do INSS,
+          pensão por morte, direitos de quem tem 60 anos ou mais e a escala 5x2. A busca e o filtro acontecem aqui
+          no seu celular — a página já veio pronta.
         </p>
       </div>
 
