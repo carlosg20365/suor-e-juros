@@ -10,7 +10,7 @@ export const site = {
   locale: "pt-BR",
   youtube: "https://www.youtube.com/@suorejuros",
   subscribe: "https://www.youtube.com/@suorejuros?sub_confirmation=1",
-  updated: "2026-12-21",
+  updated: "2026-12-22",
   logo: "https://carlosg20365.github.io/suor-e-juros/logo.svg",
 } as const;
 

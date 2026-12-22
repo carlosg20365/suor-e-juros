@@ -2,6 +2,11 @@ import type { Short } from "./types";
 
 export const shorts: Short[] = [
   {
+    videoId: "cmgMTD-LlgU",
+    title: "Salário mínimo de R$ 1.743: A verdade sobre o seu pagamento",
+    articleSlug: "salario-minimo-2027-carne-13-salario",
+  },
+  {
     videoId: "sHXg1TTttDY",
     title: "Dinheiro sumindo do seu INSS? Confira agora!",
   },
