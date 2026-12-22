@@ -9,7 +9,7 @@ export function ShortsStrip() {
       <div className="section-head">
         <p className="eyebrow">YouTube</p>
         <h2 id="shorts-title">Shorts em 1 minuto</h2>
-        <p>Onze explicações curtas do canal. O vídeo abre no YouTube.</p>
+        <p>Doze explicações curtas do canal. O vídeo abre no YouTube.</p>
       </div>
       <div className="shorts-row">
         {shorts.map((short) => (
