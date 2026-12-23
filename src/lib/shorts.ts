@@ -2,6 +2,11 @@ import type { Short } from "./types";
 
 export const shorts: Short[] = [
   {
+    videoId: "yX2uawrCQcE",
+    title: "Atenção aposentados: datas de JANEIRO do INSS por final",
+    articleSlug: "calendario-inss-2027-pagamento-janeiro-fevereiro",
+  },
+  {
     videoId: "cmgMTD-LlgU",
     title: "Salário mínimo de R$ 1.743: A verdade sobre o seu pagamento",
     articleSlug: "salario-minimo-2027-carne-13-salario",
