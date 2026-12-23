@@ -8,7 +8,7 @@ export const descontos60: Article = {
   category: "direitos-60",
   videoId: "v7grGWcug88",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-23",
   sources: [
     {
       label: "Estatuto do Idoso — Lei nº 10.741, de 1º de outubro de 2003",
@@ -25,6 +25,10 @@ export const descontos60: Article = {
     {
       label: "Meu INSS",
       href: "https://meu.inss.gov.br/",
+    },
+    {
+      label: "Farmácia Popular 2027: corte de R$ 1 bilhão e o remédio de graça",
+      href: "/artigos/farmacia-popular-corte-1-bilhao-remedio-gratis-2027/",
     },
   ],
   blocks: [
@@ -157,7 +161,7 @@ export const descontos60: Article = {
     },
     {
       type: "p",
-      text: "A Farmácia Popular, do Ministério da Saúde, oferece medicamentos da lista oficial — hipertensão, diabetes e asma estão no centro — de graça ou com copagamento, conforme o item e a regra vigente, mediante receita. Não é um convênio de desconto do cartão do idoso. É programa do SUS. A receita precisa estar válida e o estabelecimento, credenciado. Pagar o anti-hipertensivo na farmácia da esquina, todo mês, sem ter perguntado na unidade de saúde, é um dos vazamentos mais comuns do benefício.",
+      text: "A Farmácia Popular, do Ministério da Saúde, oferece de graça os medicamentos da lista oficial — hipertensão, diabetes e asma estão no centro — mediante receita. Não é um convênio de desconto do cartão do idoso. É programa do SUS. A receita precisa estar válida e o estabelecimento, credenciado. Pagar o anti-hipertensivo na farmácia da esquina, todo mês, sem ter perguntado, é um dos vazamentos mais comuns do benefício. O corte de R$ 1 bilhão proposto para 2027, a lista e os quatro erros no balcão estão no [guia da Farmácia Popular](/artigos/farmacia-popular-corte-1-bilhao-remedio-gratis-2027/).",
     },
     {
       type: "h2",
