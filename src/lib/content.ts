@@ -4,6 +4,7 @@ import { chequeRotativo } from "./articles/cheque-rotativo";
 import { contasJaneiro } from "./articles/contas-janeiro";
 import { descontos60 } from "./articles/descontos-60";
 import { escala5x2 } from "./articles/escala-5x2";
+import { farmaciaPopular } from "./articles/farmacia-popular";
 import { isencaoIr } from "./articles/isencao-ir";
 import { megaDaVirada } from "./articles/mega-da-virada";
 import { pagamentoDezembro } from "./articles/pagamento-dezembro";
@@ -32,7 +33,7 @@ export const categories: Category[] = [
   {
     id: "direitos-60",
     label: "Direitos 60+",
-    description: "Descontos e gratuidades que a lei prevê e a cidade precisa confirmar.",
+    description: "Descontos, gratuidades e a Farmácia Popular: o que a regra prevê e o balcão precisa confirmar.",
   },
   {
     id: "aposentadoria",
@@ -42,6 +43,7 @@ export const categories: Category[] = [
 ];
 
 export const articles: Article[] = [
+  farmaciaPopular,
   isencaoIr,
   megaDaVirada,
   prazoInss,
